@@ -21,7 +21,7 @@
     "vue": "^3.0.0",
     "vue-cookie": "^1.1.4",
     "vue-fullscreen": "^2.1.5",
-    "vue-i18n": "^8.0.0",
+    "vue-i18n": "^11.4.22",
     "vue-jsonp": "^0.1.8",
     "vue-router": "^3.0.3",
     "vue2-leaflet": "^2.6.0",
